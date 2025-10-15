@@ -1,1 +1,31 @@
 /* You can add global styles to this file, and also import other style files */
+/* @use '@angular/material' as mat;
+
+// Include the core styles for Angular Material
+@include mat.core();
+
+// Define a light theme
+$my-theme: mat.define-light-theme(
+  (
+    color: (
+      primary: mat.define-palette(mat.$indigo-palette),
+      accent: mat.define-palette(mat.$pink-palette),
+    ),
+  )
+);
+
+// Apply the theme to all Angular Material components
+@include mat.all-component-themes($my-theme);
+
+html,
+body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: Roboto, 'Helvetica Neue', sans-serif;
+}
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+
+/* Angular Material theming should be placed in a SCSS file, not CSS. */
+/* // Removed prebuilt theme import to use the defined SCSS theme above. */

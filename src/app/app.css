@@ -1,0 +1,11 @@
+.spacer {
+  flex: 1 1 auto;
+}
+a {
+  color: white;
+  text-decoration: none;
+  margin-left: 10px;
+}
+.primary {
+  background-color: #3f51b5;
+}

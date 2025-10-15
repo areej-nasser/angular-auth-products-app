@@ -1,0 +1,58 @@
+<div class="center-container">
+  <form #loginForm="ngForm" (ngSubmit)="onSubmit(loginForm)" class="login-form">
+    <mat-card class="register-card">
+      <mat-card-header>
+        <mat-card-title>Login</mat-card-title>
+      </mat-card-header>
+      <br />
+      <mat-card-content class="form">
+        <mat-form-field appearance="fill">
+          <mat-label>Email</mat-label>
+          <input
+            matInput
+            type="text"
+            name="email"
+            [(ngModel)]="user.username"
+            required
+            email
+            #username="ngModel"
+            autocomplete="email"
+          />
+          <mat-error *ngIf="username.invalid && (username.dirty || username.touched)">
+            <span *ngIf="username.errors?.['required']">Email is required</span>
+          </mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="fill">
+          <mat-label>Password</mat-label>
+          <input
+            matInput
+            type="password"
+            name="password"
+            [(ngModel)]="user.password"
+            required
+            minlength="6"
+            #password="ngModel"
+            autocomplete="current-password"
+          />
+          <mat-error *ngIf="password.invalid && (password.dirty || password.touched)">
+            <span *ngIf="password.errors?.['required']">Password is required</span>
+            <span *ngIf="password.errors?.['minlength']"
+              >Password must be at least 6 characters long</span
+            >
+          </mat-error>
+        </mat-form-field>
+        <mat-card-actions>
+          <button mat-raised-button color="primary" type="submit" [disabled]="loginForm.invalid">
+            Login
+          </button>
+        </mat-card-actions>
+        <mat-card-actions>
+          <div>Don't have an account? <a routerLink="/register">Register</a></div>
+        </mat-card-actions>
+      </mat-card-content>
+    </mat-card>
+  </form>
+</div>
+
+<!-- <p>login works!</p> -->

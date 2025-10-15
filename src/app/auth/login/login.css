@@ -1,0 +1,63 @@
+/* login.component.css */
+/*
+.login-card {
+  max-width: 400px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+mat-form-field {
+  width: 100%;
+}
+mat-card-actions {
+  justify-content: center;
+  width: 100%;
+}
+
+.login-actions {
+  text-align: center;
+  margin-top: 20px;
+}
+.form {
+  margin: 20px;
+  margin: auto;
+}
+button {
+  width: 100%;
+} */
+.center-container {
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+  min-height: 100vh;
+  padding: 20px;
+  background-color: var(--mat-sys-surface, #fafafa);
+}
+
+.register-card {
+  max-width: 400px;
+  width: 100%;
+}
+
+.register-card mat-card-title {
+  text-align: center;
+}
+
+.register-card mat-card-content {
+  padding-top: 16px;
+}
+
+.register-card mat-form-field {
+  width: 100%;
+}
+
+.register-card mat-card-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.already-have-account {
+  text-align: center;
+  margin-top: 10px;
+}
